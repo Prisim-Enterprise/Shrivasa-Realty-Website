@@ -1,8 +1,8 @@
 # Shrivasa Realty Website — Reference Build
 
-A static, offline copy of the **RealDev** real estate website template (built in Framer), kept as a design and structure reference for the Shrivasa Realty website.
+A static website for **Shrivasa Realty & Developers**, adapted from the **RealDev** real estate template (built in Framer).
 
-> **Not for production as-is.** The design, images, videos and text belong to the template's creator (RealMehedi, Framer Marketplace). Before any of this goes live, either buy/remix the template on Framer or rebuild the site with Shrivasa Realty's own code and content. Keep this repository **private**.
+> **Not for production as-is.** The design, code and remaining template media belong to the template's creator (RealMehedi, Framer Marketplace). Before any of this goes live, either buy/remix the template on Framer or rebuild the site with Shrivasa Realty's own code and content. Keep this repository **private**.
 
 ## Run locally
 
@@ -19,18 +19,18 @@ Any static server works, for example `npx serve .`.
 
 ## What's included
 
-50 pages, each a folder with its own `index.html`:
+32 pages, each a folder with its own `index.html`:
 
 | Section | Path | Pages |
 |---|---|---|
-| Home | `/` | Hero, featured properties, stats, testimonials, promises, latest blogs, landowner call to action |
-| About | `/about/` | Company story and careers section |
-| Properties | `/properties/` | Listing page + 15 project pages |
-| Locations | `/locations/` | Listing page + 8 area pages |
+| Home | `/` | Opening video, featured properties, stats, testimonials, blogs |
+| Properties | `/properties/` | Listing page + 6 project pages |
+| Locations | `/locations/` | Listing page + 4 area pages |
 | Services | `/services/` | Overview + 6 service pages |
-| Blog | `/blogs/` | Listing page + 7 articles |
-| Careers | `/career/` | 3 job posts |
-| Other | `/landowners/`, `/reviews/`, `/contact-us/`, `/privacy-policy/`, `/terms/` | |
+| Blog | `/blogs/` | Listing page + 5 articles |
+| Other | `/about/`, `/landowners/`, `/reviews/`, `/contact-us/`, `/privacy-policy/`, `/terms/` | |
+
+The home page opening video is `assets/framerusercontent.com/assets/hero-sunset.mp4`, a colour-graded copy of Mixkit clip 16024.
 
 ## Folder structure
 
@@ -38,7 +38,7 @@ Any static server works, for example `npx serve .`.
 .
 ├── index.html                  # Home page
 ├── <section>/index.html        # Section pages (about, properties, …)
-├── <section>/<item>/index.html # Detail pages (properties/aurelius-skyline, …)
+├── <section>/<item>/index.html # Detail pages (properties/coconut-county, …)
 └── assets/framerusercontent.com/
     ├── images/                 # Photos, renders, icons (~169 MB)
     ├── assets/                 # Videos (.mp4) and fonts (.woff2) (~78 MB)
@@ -65,10 +65,10 @@ The "©Template by RealMehedi" footer credit is kept intentionally.
 - **Forms do not belong to us.** Contact and newsletter forms still submit to Framer's form API, into the template owner's account. Do not use them for real enquiries.
 - **Some assets load from the internet.** A few image URLs inside the JavaScript and the icon library still point to Framer's CDN, so the site is not fully offline.
 - **Console warnings.** A few "server/client mismatch" warnings come from the template's rolling-text animation. They are harmless and also present on the original site.
-- **Content is placeholder.** All company names, projects, locations (Dubai/UAE), testimonials and contact details are the template's demo content.
+- **Content needs sign-off.** Confirm company facts, project details, testimonials and contact details before going live.
 
 ## Next steps
 
-- Decide between licensing the template on Framer or rebuilding the site with an editable stack (for example Next.js or plain HTML/CSS) using this build as the reference.
-- Collect Shrivasa Realty content: logo, brand colours, property listings, locations, services, team, testimonials and contact details.
+- Decide between licensing the template on Framer or rebuilding the site with an editable stack.
+- Confirm the content with Shrivasa Realty.
 - Set up a real form backend for enquiries.
