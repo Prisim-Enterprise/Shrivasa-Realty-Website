@@ -62,7 +62,7 @@ The "©Template by RealMehedi" footer credit is kept intentionally.
 ## Known limitations
 
 - **The code is compiled, not source.** The JavaScript in `assets/` is minified Framer build output. Editing text or layout means editing the HTML *and* the matching JS bundle, otherwise React re-renders the original content after the page loads.
-- **Forms do not belong to us.** Contact and newsletter forms still submit to Framer's form API, into the template owner's account. Do not use them for real enquiries.
+- **Forms open WhatsApp.** Contact and newsletter forms open a pre-filled WhatsApp message to +91 90601 85719 (`assets/shrivasa/forms.js`). The visitor must press send; nothing is stored on a server.
 - **Some assets load from the internet.** A few image URLs inside the JavaScript and the icon library still point to Framer's CDN, so the site is not fully offline.
 - **Console warnings.** A few "server/client mismatch" warnings come from the template's rolling-text animation. They are harmless and also present on the original site.
 - **Content needs sign-off.** Confirm company facts, project details, testimonials and contact details before going live.
